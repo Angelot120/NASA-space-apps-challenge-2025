@@ -1,0 +1,65 @@
+/* Styles pour Leaflet */
+@import 'leaflet/dist/leaflet.css';
+
+/* Personnalisation des styles Leaflet */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  padding: 0;
+}
+
+.leaflet-popup-tip {
+  background: white;
+  border: 1px solid #e5e7eb;
+}
+
+/* Mode sombre pour Leaflet */
+.dark .leaflet-popup-content-wrapper {
+  background: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #374151;
+}
+
+.dark .leaflet-popup-tip {
+  background: #1f2937;
+  border: 1px solid #374151;
+}
+
+/* Styles pour les marqueurs personnalisés */
+.custom-marker {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  text-align: center;
+  line-height: 1;
+}
+
+/* Animation pour les cercles d'alerte */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.alert-circle {
+  animation: pulse 2s infinite;
+}

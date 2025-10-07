@@ -1,0 +1,42 @@
+# Django et extensions
+Django==5.2.7
+djangorestframework
+django-cors-headers
+django-filter
+django-extensions
+
+# Base de données
+psycopg2-binary
+
+# Tâches asynchrones
+celery
+redis
+django-celery-beat
+
+# IA et Machine Learning
+tensorflow
+scikit-learn
+numpy
+pandas
+opencv-python
+
+# Géospatial
+geopandas
+rasterio
+shapely
+folium
+
+# APIs externes
+requests
+python-dotenv
+
+# Notifications
+twilio
+firebase-admin
+
+# Monitoring et logs
+django-debug-toolbar
+
+# Utilitaires
+python-dateutil
+Pillow
