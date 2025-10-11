@@ -1,0 +1,20 @@
+# Dépendances pour l'intelligence artificielle
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+joblib>=1.3.0
+
+# Pour les modèles de deep learning (optionnel)
+# tensorflow>=2.13.0
+# torch>=2.0.0
+
+# Pour l'analyse de données
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Pour le traitement des séries temporelles
+# statsmodels>=0.14.0
+
+# Pour l'optimisation des hyperparamètres
+# optuna>=3.0.0

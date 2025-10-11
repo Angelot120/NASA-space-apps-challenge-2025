@@ -1,0 +1,20 @@
+# Configuration des APIs météo
+# Copiez ce fichier vers .env et ajoutez vos vraies clés API
+
+# OpenWeatherMap API (gratuit jusqu'à 1000 appels/jour)
+OPENWEATHER_API_KEY=your_openweather_api_key_here
+
+# WeatherAPI (gratuit jusqu'à 1 million d'appels/mois)
+WEATHER_API_KEY=your_weather_api_key_here
+
+# AccuWeather API (gratuit jusqu'à 50 appels/jour)
+ACCUWEATHER_API_KEY=your_accuweather_api_key_here
+
+# Weatherbit API (gratuit jusqu'à 500 appels/jour)
+WEATHERBIT_API_KEY=your_weatherbit_api_key_here
+
+# Instructions pour obtenir les clés API :
+# 1. OpenWeatherMap : https://openweathermap.org/api
+# 2. WeatherAPI : https://www.weatherapi.com/
+# 3. AccuWeather : https://developer.accuweather.com/
+# 4. Weatherbit : https://www.weatherbit.io/api

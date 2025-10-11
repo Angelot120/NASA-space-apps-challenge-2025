@@ -1,0 +1,21 @@
+# Configuration des APIs NASA
+# Copiez ce fichier vers .env et ajoutez vos vraies clés API
+
+# NASA API (gratuit, clé DEMO_KEY par défaut)
+NASA_API_KEY=DEMO_KEY
+
+# Instructions pour obtenir une clé API NASA :
+# 1. Allez sur https://api.nasa.gov/
+# 2. Remplissez le formulaire pour obtenir une clé API gratuite
+# 3. Ajoutez-la dans le fichier .env : NASA_API_KEY=votre_cle_nasa
+# 4. Redémarrez le serveur Django
+
+# APIs NASA disponibles :
+# - Earth Observations API : Données satellitaires terrestres
+# - Mars Weather API : Données météo de Mars
+# - Near Earth Objects API : Astéroïdes et comètes
+# - Astronomy Picture of the Day API : Images astronomiques
+# - Solar System API : Données du système solaire
+
+# Note : Les APIs NASA ne fournissent pas directement de données météo terrestres,
+# mais nous utilisons leurs données satellitaires pour générer des prédictions intelligentes.

@@ -24,5 +24,5 @@ urlpatterns = [
     path('api/core/', include('core.urls')),
     path('api/alerts/', include('alerts.urls')),
     path('api/guardians/', include('guardians.urls')),
-    path('api/ai/', include('ai.urls')),
+    path('api/ai/', include('ai_urls')),
 ]
